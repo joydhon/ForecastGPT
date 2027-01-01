@@ -4,6 +4,8 @@
 
 **Team Neural Nexus · BUET BK-IAC · Batch 33**
 
+[Combined presentation (PDF)](Team_Neural_Nexus_Projects.pdf) · [Assignment 1 report (PDF)](https://github.com/joydhon/News-Summarization-from-Scratch/blob/main/News_Summarization_Assignment_1.pdf)
+
 How much capacity should an airline plan for July? We compared nine forecasts and tested what a 20% jump in demand would mean for the summer schedule.
 
 [Open the executed notebook](ForecastGPT.ipynb) · [Download the sample data](AirPassengers.csv)
