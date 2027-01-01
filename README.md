@@ -24,3 +24,20 @@ Gemini with retrieval answered all 10 fictional practice questions correctly. Th
 ## Team Neural Nexus
 
 Joy Dhon Chakma and Md Abu Yousuf · Batch 33
+
+
+## Connect your own Gemini API key
+
+Gemini supports the question comparison and the optional business review. You can run the local forecast without a key. No Python edits are required.
+
+1. Create a key for your own project in [Google AI Studio](https://aistudio.google.com/apikey). Check quota and billing before running the evaluation.
+2. In Google Colab, open **Secrets** in the left sidebar. Add a secret named `GEMINI_API_KEY`. Paste only the key as its value and enable **Notebook access** for this notebook.
+3. Leave `key_source` on **Auto**. In Jupyter, set the same environment variable before starting the kernel, or use **Hidden input** at the notebook prompt.
+4. Select **Practice** and run the comparison cell. Check the Gemini row for completed answers. If you see `SecretNotFoundError`, check spelling and notebook access, then rerun the cell. If quota is exhausted, resume later.
+5. Keep `gemini_review` on **Ask first** to inspect the facts before sharing. Use only public or synthetic data for external review. Select **Skip Gemini** and **Local only** to disable Gemini calls.
+
+Keep the key out of code, outputs, screenshots and GitHub. Revoke any key shared by mistake.
+
+## Example reports
+
+[Word business report](ForecastGPT_Report.docx) · [Excel workbook with forecasts and practice results](ForecastGPT_Report.xlsx)
