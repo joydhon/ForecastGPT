@@ -1,5 +1,11 @@
 # ForecastGPT
 
+<img align="right" width="235" src="ForecastGPT.png" alt="ForecastGPT cover">
+
+**Team Neural Nexus · BUET BK-IAC · Batch 33**
+
+How much capacity should an airline plan for July? We compared nine forecasts and tested what a 20% jump in demand would mean for the summer schedule.
+
 [Open the executed notebook](ForecastGPT.ipynb) · [Download the sample data](AirPassengers.csv)
 
 A planner can upload a monthly series, compare forecasts and ask how a change in demand would affect capacity. The notebook produces a Word report and a multi-sheet Excel workbook.
@@ -23,7 +29,7 @@ Gemini with retrieval answered all 10 fictional practice questions correctly. Th
 
 ## Team Neural Nexus
 
-Joy Dhon Chakma and Md Abu Yousuf · Batch 33
+Joy Dhon Chakma (165020) and Md Abu Yousuf (164913) · Batch 33
 
 
 ## Connect your own Gemini API key
@@ -41,3 +47,5 @@ Keep the key out of code, outputs, screenshots and GitHub. Revoke any key shared
 ## Example reports
 
 [Word business report](ForecastGPT_Report.docx) · [Excel workbook with forecasts and practice results](ForecastGPT_Report.xlsx)
+
+[News Summarization from Scratch](https://github.com/joydhon/News-Summarization-from-Scratch) is our separate news project.
